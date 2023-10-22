@@ -3,7 +3,7 @@
 
 This is a program that performs circular printing function. Although it may seem useless, it can be used as a demonstration or a learning tool（这是一个执行循环打印功能的程序，虽然看起来没有什么用处，但它可以作为演示或学习工具）.
 
-作者（Author）: ReWhite
+作者（Author）: ReWhite \n
 日期（Date）: 2023.10.22
 
 ## Introduction（简介）
