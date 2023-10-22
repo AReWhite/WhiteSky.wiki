@@ -1,14 +1,14 @@
 # Welcome to the WhiteSky wiki!
 # Circular Printing Program（循环打印程序）
 
-This is a program that performs circular printing function. Although it may seem useless, it can be used as a demonstration or a learning tool（这是一个执行循环打印功能的程序，虽然看起来没有什么用处，但它可以作为演示或学习工具）.
+This is a program that performs circular printing function. Although it may seem useless, it can be used as a demonstration or a learning tool<br>（这是一个执行循环打印功能的程序，虽然看起来没有什么用处，但它可以作为演示或学习工具）.
 
 作者（Author）: ReWhite <br>
 日期（Date）: 2023.10.22
 
 ## Introduction（简介）
 
-The Circular Printing Program is designed to continuously print a specified text along with the current time. It allows customization of the text, printing interval, and the number of iterations（循环打印程序旨在连续打印指定的文本和当前时间，允许自定义文本、打印间隔以及迭代次数）.
+The Circular Printing Program is designed to continuously print a specified text along with the current time. It allows customization of the text, printing interval, and the number of iterations<br>（循环打印程序旨在连续打印指定的文本和当前时间，允许自定义文本、打印间隔以及迭代次数）.
 
 ## Usage（使用）
 
